@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Kopi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one calm centred column, wide margins, soft clay-and-moss blocks on oat. */
+:root{
+  --oat:#f3ede3; --paper:#faf6ef; --bark:#3b2f27; --clay:#a8603f; --moss:#5f6b4a; --sand:#dccfba;
+  --muted:#6f6154;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --oat:#231d18; --paper:#2c241e; --bark:#efe5d6; --clay:#d38a63; --moss:#a3b184; --sand:#46392f; --muted:#b5a592; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --oat:#231d18; --paper:#2c241e; --bark:#efe5d6; --clay:#d38a63; --moss:#a3b184; --sand:#46392f; --muted:#b5a592; color-scheme:dark;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--oat);color:var(--bark);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.note{font-size:.8rem;color:var(--muted);margin-top:1.25rem}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:clamp(3rem,9vw,7rem) 0 clamp(3rem,8vw,6rem)}
+.hero .wrap{display:grid;gap:clamp(2rem,6vw,4rem);grid-template-columns:1fr;align-items:center}
+@media(min-width:56rem){.hero .wrap{grid-template-columns:1.25fr 1fr}}
+.kicker{font-size:.9rem;letter-spacing:.04em;color:var(--moss);font-weight:600;margin-bottom:1.25rem}
+.hero h1{font-size:clamp(3.25rem,10vw,6rem);letter-spacing:-.02em;margin-bottom:1.25rem}
+.hero .lede{max-width:30rem;font-size:1.2rem;color:var(--muted)}
+.hours{margin-top:2.25rem;padding:1.5rem 1.5rem 1.25rem;background:var(--paper);border-radius:18px;max-width:30rem}
+.hours h2{font-size:1.15rem;margin-bottom:.75rem}
+.hours dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem 1.5rem}
+.hours dt{color:var(--muted)}
+.hours dd{margin:0;font-variant-numeric:tabular-nums;text-align:right}
+.hours .early{color:var(--clay);font-weight:600}
+.art{justify-self:center;width:min(100%,22rem)}
+.art svg{width:100%;height:auto;display:block}
+.art .steam{animation:drift 6s ease-in-out infinite}
+.art .steam:nth-of-type(2){animation-delay:1.5s}
+@keyframes drift{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(-6px);opacity:.9}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Neighbourhood coffee, unhurried</p>
+      <h1>Rumah Kopi</h1>
+      <p class="lede">A small room for slow mornings. Good coffee, warm toast and a table with your name on it before the day gets loud.</p>
+      <div class="hours">
+        <h2>Opening hours</h2>
+        <dl>
+          <dt>Monday to Friday</dt><dd class="early">7:00 am – 3:00 pm</dd>
+          <dt>Saturday</dt><dd>8:00 am – 4:00 pm</dd>
+          <dt>Sunday</dt><dd>8:00 am – 2:00 pm</dd>
+        </dl>
+        <p class="note" style="margin-top:1rem">Sample hours. Replace with your real ones.</p>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 320 320" fill="none">
+        <circle cx="160" cy="170" r="140" fill="var(--sand)"/>
+        <path class="steam" d="M130 92c-14-16 14-26 0-44" stroke="var(--moss)" stroke-width="5" stroke-linecap="round"/>
+        <path class="steam" d="M165 98c-14-16 14-26 0-44" stroke="var(--moss)" stroke-width="5" stroke-linecap="round"/>
+        <path class="steam" d="M200 92c-14-16 14-26 0-44" stroke="var(--moss)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M92 130h136v62a68 68 0 0 1-68 68 68 68 0 0 1-68-68z" fill="var(--clay)"/>
+        <path d="M228 150h14a24 24 0 0 1 0 48h-18" stroke="var(--clay)" stroke-width="12" stroke-linecap="round"/>
+        <ellipse cx="160" cy="130" rx="68" ry="12" fill="var(--bark)"/>
+        <ellipse cx="160" cy="276" rx="104" ry="10" fill="var(--bark)" opacity=".18"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.morning{padding:0 0 clamp(3rem,8vw,6rem)}
+.morning .box{background:var(--moss);color:#fbf7ef;border-radius:24px;padding:clamp(1.75rem,5vw,3.25rem);display:grid;gap:1rem 3rem;grid-template-columns:1fr}
+@media(min-width:56rem){.morning .box{grid-template-columns:1fr 1.2fr;align-items:center}}
+:root[data-theme="dark"] .morning .box{color:#1f1a15}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .morning .box{color:#1f1a15}}
+.morning h2{font-size:clamp(1.75rem,4.5vw,2.5rem)}
+.morning p{font-size:1.1rem;max-width:34rem}
+.morning .note{color:inherit;opacity:.8}
+</style>
+<section class="morning" aria-labelledby="morning-h">
+  <div class="wrap">
+    <div class="box">
+      <h2 id="morning-h">The early table</h2>
+      <div>
+        <p>Come in on a weekday before 10:30 and any coffee with a slice of toast or a pastry is $6. There is always a seat by the window, a power socket and no rush.</p>
+        <p class="note">Sample offer. Edit the price and times to suit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.menu{padding:clamp(2rem,6vw,4rem) 0 clamp(3.5rem,9vw,7rem)}
+.menu .head{max-width:34rem;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.menu h2{font-size:clamp(2.25rem,6vw,3.25rem);margin-bottom:.75rem}
+.menu .head p{color:var(--muted)}
+.grid{display:grid;gap:1.25rem;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
+@media(min-width:40rem){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:64rem){.grid{grid-template-columns:repeat(3,1fr);gap:1.5rem}}
+.card{background:var(--paper);border-radius:20px;padding:1.75rem 1.5rem 1.5rem;display:flex;flex-direction:column;gap:1rem;min-width:0}
+.card .tag{font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--clay)}
+.card h3{font-size:1.5rem}
+.card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.card li{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.card li span:first-child{min-width:0}
+.card small{display:block;color:var(--muted);font-size:.9rem;line-height:1.4}
+.price{font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+</style>
+<main>
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="menu-h">On the menu</h2>
+      <p>Simple things done carefully. Everything is made in the morning and goes when it goes.</p>
+    </div>
+    <ul class="grid">
+      <li class="card">
+        <span class="tag">Coffee</span>
+        <h3>From the machine</h3>
+        <ul>
+          <li><span>Kopi O<small>Strong, sweet, the old way</small></span><span class="price">3.20</span></li>
+          <li><span>Flat white<small>Two shots, silky milk</small></span><span class="price">5.00</span></li>
+          <li><span>Long black<small>Clean and bright</small></span><span class="price">4.50</span></li>
+          <li><span>Iced latte<small>Oat or fresh milk</small></span><span class="price">5.50</span></li>
+        </ul>
+      </li>
+      <li class="card">
+        <span class="tag">Toast and bakes</span>
+        <h3>Something warm</h3>
+        <ul>
+          <li><span>Kaya butter toast<small>Thick-cut, coconut jam, cold butter</small></span><span class="price">4.20</span></li>
+          <li><span>Soft eggs on sourdough<small>Chilli oil, spring onion</small></span><span class="price">8.50</span></li>
+          <li><span>Butter croissant<small>Baked at six</small></span><span class="price">4.50</span></li>
+          <li><span>Banana loaf<small>With a little salt on top</small></span><span class="price">3.80</span></li>
+        </ul>
+      </li>
+      <li class="card">
+        <span class="tag">Not coffee</span>
+        <h3>For a gentler start</h3>
+        <ul>
+          <li><span>Teh tarik<small>Pulled until frothy</small></span><span class="price">3.20</span></li>
+          <li><span>Hojicha latte<small>Roasted, mellow, no jitters</small></span><span class="price">5.50</span></li>
+          <li><span>Hot chocolate<small>Dark, not too sweet</small></span><span class="price">5.00</span></li>
+          <li><span>Fresh lime soda<small>Sharp and cold</small></span><span class="price">3.80</span></li>
+        </ul>
+      </li>
+    </ul>
+    <p class="note">Sample menu and prices in S$. Swap in your own.</p>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{background:var(--sand);padding:clamp(3rem,7vw,5rem) 0 2.5rem}
+.foot .wrap{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:48rem){.foot .wrap{grid-template-columns:1.2fr 1fr 1fr}}
+.foot h2{font-size:2rem}
+.foot h3{font-size:1.1rem;margin-bottom:.5rem}
+.foot address{font-style:normal}
+.foot p,.foot address{color:var(--bark)}
+.foot .small{grid-column:1/-1;font-size:.85rem;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--bark) 18%,transparent);padding-top:1.25rem}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Rumah Kopi</h2>
+      <p style="margin-top:.5rem;max-width:20rem">Walk in, sit down, stay as long as the coffee lasts.</p>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <address>12 Lorong Kopi<br>Singapore 000000</address>
+      <p class="note" style="margin-top:.5rem">Sample address. Replace with yours.</p>
+    </div>
+    <div>
+      <h3>Weekday mornings</h3>
+      <p>Open from 7:00 am, Monday to Friday. Dogs on the leash and strollers are welcome.</p>
+    </div>
+    <p class="small">&copy; Rumah Kopi</p>
+  </div>
+</footer>
+
+</body>
+</html>
